@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: security-agent-config
-  namespace: default          # Change to your target namespace
+  namespace: agents          # Change to your target namespace
 data:
   # ── LM Studio / MLX endpoint ───────────────────────────────────────────────
   # If LM Studio is running on a node (host network), use the node IP or

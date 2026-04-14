@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: code-security-agent
-  namespace: default          # Match namespace in configmap.yaml
+  namespace: agents          # Match namespace in configmap.yaml
   labels:
     app: code-security-agent
     version: "1.0.0"
